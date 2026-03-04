@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - EmployeeFlow</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="images/logo.png" type="">
+</head>
+<body>
+<div id="loadingSpinner" class="loading-spinner" style="display: none;">
+    <div class="spinner"></div>
+</div>
+
+<div id="toastContainer" class="toast-container"></div>
+
+<div class="auth-section">
+    <div class="auth-forms">
+        <div class="auth-card animate__animated animate__fadeIn">
+            <div class="auth-logo">
+                <img src="images/logo.png" alt="EmployeeFlow Logo" class="auth-logo-img">
+            </div>
+
+            <div class="auth-header">
+                <h2>Create Account</h2>
+            </div>
+
+            <form id="registerForm" class="auth-form">
+                <div class="input-group">
+                    <label for="regUsername">
+                        <i class="fas fa-user"></i>
+                        Username
+                    </label>
+                    <input type="text" id="regUsername" placeholder="Choose a username" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="regEmail">
+                        <i class="fas fa-envelope"></i>
+                        Email
+                    </label>
+                    <input type="email" id="regEmail" placeholder="Enter your email" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="regPassword">
+                        <i class="fas fa-lock"></i>
+                        Password
+                    </label>
+                    <div class="password-input-wrapper">
+                        <input type="password" id="regPassword" placeholder="Create a password" required>
+                        <button type="button" class="password-toggle" onclick="togglePassword('regPassword')">
+                            <i class="far fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="regConfirmPassword">
+                        <i class="fas fa-lock"></i>
+                        Confirm Password
+                    </label>
+                    <div class="password-input-wrapper">
+                        <input type="password" id="regConfirmPassword" placeholder="Confirm your password" required>
+                        <button type="button" class="password-toggle" onclick="togglePassword('regConfirmPassword')">
+                            <i class="far fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="password-strength-container">
+                    <div class="strength-text">Password strength</div>
+                    <div class="strength-bars">
+                        <div class="strength-bar" id="strengthBar1"></div>
+                        <div class="strength-bar" id="strengthBar2"></div>
+                        <div class="strength-bar" id="strengthBar3"></div>
+                    </div>
+                    <div class="strength-message" id="strengthMessage"></div>
+                </div>
+
+                <button type="submit" class="auth-btn">
+                    <span>Create Account</span>
+                    <i class="fas fa-user-plus"></i>
+                </button>
+            </form>
+
+            <div class="auth-footer">
+                <p>Already have an account? <a href="signin.html">Sign in</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="auth-image"></div>
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>
